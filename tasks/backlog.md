@@ -4,7 +4,7 @@ reading_mode: register
 
 # Backlog
 
-Work for later, each row with what it waits on. A row goes when it is done or becomes a task file. The prototype's catch-up to the proposal, timestamp moments and one `resources/write`, moved to `tasks/events-carry-only-the-moment.md` on 2026-12-11. The prototype's known residuals stay where the build left them, in `tasks/archive/master-plan.md` § *Open after the build*.
+Work for later, each row with what it waits on. A row goes when it is done or becomes a task file. The prototype's catch-up to the proposal, timestamp moments and one `resources/write`, moved to `tasks/a-sync-brings-the-change.md` on 2026-12-11. The prototype's known residuals stay where the build left them, in `tasks/archive/master-plan.md` § *Open after the build*.
 
 ## After the working group reads the proposal
 

@@ -1,6 +1,6 @@
 # The prototype takes SEP-3415's types from the Events extension's published schema
 
-**Status:** Pass 1, drafted 2026-12-17 for Larry's read. It waits on nothing, and goes before `events-carry-only-the-moment.md`'s catch-up, since that file's D10 moves the event to poll mode, whose types this task brings. It has no phases yet. Q1 and Q2 are Larry's, each with a recommendation.
+**Status:** Pass 1, drafted 2026-12-17 for Larry's read. It waits on nothing, and goes before `a-sync-brings-the-change.md`'s catch-up, since that file's D10 moves the event to poll mode, whose types this task brings. It has no phases yet. Q1 and Q2 are Larry's, each with a recommendation.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ A hand-kept copy of another extension's types is what this repo's CLAUDE.md rule
 
 ## Relationships
 
-- **Gates `events-carry-only-the-moment.md`'s catch-up.** Its D10 sends the event by poll mode, and `PollEventsRequest` and `PollEventsResult` come with the published schema, so that work writes no Events types of its own.
+- **Gates `a-sync-brings-the-change.md`'s catch-up.** Its D10 sends the event by poll mode, and `PollEventsRequest` and `PollEventsResult` come with the published schema, so that work writes no Events types of its own.
 - **Gated by nothing.** The published schema is at Beta, as the Events text the proposal pins is.
 
 ## Current state
